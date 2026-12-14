@@ -83,6 +83,7 @@
 - [RasPiBrew](https://github.com/steve71/RasPiBrew) - Raspberry Pi Temperature Controller for homebrewing and sous vide cooking.
 - [recipe-scrapers](https://github.com/hhursev/recipe-scrapers) - Python library for scraping recipes from hundreds of cooking websites.
 - [Recipe Hero](https://github.com/bryceadams/Recipe-Hero) - A free recipe plugin that makes food taste better.
+- [Recipe Search MCP](https://github.com/siopenany/just-mcps/tree/main/packages/recipe-search-mcp) - MCP server that lets AI agents search recipes and read ingredients and cooking instructions.
 - [RecipeParser](https://github.com/Brooke-white/RecipeParser) - A tool to convert online recipes into Markdown format.
 - [RecipeSage](https://github.com/julianpoy/RecipeSage) - Collaborative recipe keeper, meal planner, and shopping list organizer.
 - [Recipya](https://github.com/reaper47/recipya) - A clean, simple and powerful self-hosted recipe manager.
