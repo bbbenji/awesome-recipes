@@ -65,6 +65,7 @@
 - [Chowdown](https://github.com/clarklab/chowdown) - Simple recipes in Markdown format.
 - [CookCLI](https://github.com/cooklang/cookcli) - Command-line tool and local web server for managing recipes written in Cooklang.
 - [Domingo Fermenter Software](https://github.com/domingoclub/fermenter-software) - Software for controlling food fermentation processes (koji, tempeh).
+- [FlourScout](https://flourscout.com/conversions/) - Baking conversions between cups, grams, ounces and spoons for flour, sugar and other ingredients.
 - [Food Recipe CNN](https://github.com/Murgio/Food-Recipe-CNN) - DeepChef: Classification of Cooking Dishes with Machine Learning.
 - [foodprocessor](https://github.com/pearofducks/foodprocessor) - A React/MobX JavaScript app for displaying recipes.
 - [Grocy](https://github.com/grocy/grocy) - A self-hosted groceries and household management solution with recipe and meal planning features.
