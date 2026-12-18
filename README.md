@@ -81,6 +81,7 @@
 - [OpenEats](https://github.com/open-eats/OpenEats) - Self-hosted recipe management app built with Django and React.
 - [OwnRecipes](https://github.com/ownrecipes/OwnRecipes) - Self-hosted recipe management app, a fork of OpenEats.
 - [PiFire](https://github.com/nebhead/PiFire) - Raspberry Pi-based smart controller for pellet smokers and grills.
+- [PrepSheet Week Builder](https://steffanbloem2024-ship-it.github.io/printable-weekly-meal-prep-planner-pdfs/planner.html) - Free, zero-login web tool that turns a week of dinners into one merged, aisle-sorted grocery list and a Sunday prep list, printable on Letter or A4.
 - [RasPiBrew](https://github.com/steve71/RasPiBrew) - Raspberry Pi Temperature Controller for homebrewing and sous vide cooking.
 - [recipe-scrapers](https://github.com/hhursev/recipe-scrapers) - Python library for scraping recipes from hundreds of cooking websites.
 - [Recipe Hero](https://github.com/bryceadams/Recipe-Hero) - A free recipe plugin that makes food taste better.
