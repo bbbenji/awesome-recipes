@@ -91,6 +91,7 @@
 - [recipebook](https://github.com/dpapathanasiou/recipebook) - This is a simple application for scraping and parsing food recipe data found on the web in hRecipe format, producing results in json.
 - [SourdoughCalc](https://sourdoughcalc.app) - Free, zero-login sourdough hydration, 4-factor DDT & baker's percentage rheology calculator.
 - [Tandoor Recipes](https://github.com/TandoorRecipes/recipes) - Application for managing recipes, planning meals, building shopping lists and much more.
+- [Velora Foods Rice Water Ratio Calculator](https://velorafoods.store/rice-water-ratio-calculator/) - Free in-browser calculator for rice-to-water ratios by rice type and cooking method, with no sign-up.
 - [WonderFood](https://github.com/vaddisrinivas/wonderfood) - Local-first Android workspace for recipes, meal planning, inventory, receipts, shopping, and reviewable AI proposals.
 
 ### Developer Resources
