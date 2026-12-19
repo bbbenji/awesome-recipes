@@ -56,6 +56,7 @@
 - [CocktailBerry](https://github.com/AndreWohnsland/CocktailBerry) - Software for DIY Raspberry Pi-based cocktail making machines.
 - [de1app](https://github.com/decentespresso/de1app) - Open source tablet app for the Decent espresso machine, with shareable espresso profiles.
 - [Gaggiuino](https://github.com/Zer0-bit/gaggiuino) - Open source mod adding pressure and temperature profiling to the Gaggia Classic espresso machine.
+- [Japanese Tea Brewing & Caffeine Data](https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data) - CC-BY-4.0 CSV/JSON datasets for 21 Japanese tea brewing profiles, 36 hot/iced matcha latte scaling ratios, 22 cultivars, and printable kitchen cheat sheets, with an [interactive brew timer & calculator](https://www.prefecturestea.com/japanese-tea-brew-calculator).
 - [Open Drinks](https://github.com/alfg/opendrinks) - A community-driven collection of drink and cocktail recipes.
 - [Salt Rim](https://github.com/karlomikus/vue-salt-rim) - Web frontend for Bar Assistant.
 
@@ -71,6 +72,7 @@
 - [HeaterMeter](https://github.com/CapnBry/HeaterMeter) - Raspberry Pi-based BBQ temperature controller.
 - [ingredient-parser](https://github.com/strangetom/ingredient-parser) - Python library for parsing structured data from recipe ingredient sentences.
 - [is-vegan](https://github.com/hmontazeri/is-vegan) - A tool to help identify vegan and non-vegan food ingredients.
+- [Japanese Tea Brew Calculator](https://www.prefecturestea.com/japanese-tea-brew-calculator) - Free, zero-login leaf-to-water ratio calculator and multi-steep timer for 21 Japanese teas, plus a [matcha & latte ratio scaler](https://www.prefecturestea.com/matcha-ratio-calculator).
 - [KitchenOwl](https://github.com/TomBursch/kitchenowl) - Self-hosted grocery list and recipe manager with meal planning and expense tracking.
 - [Libre Calculator](https://github.com/tonyzedginidze/librecalculator) - Scales an ingredient quantity by the serving ratio, with input-specific worked steps and a scale-factor diagram.
 - [Mealie](https://github.com/mealie-recipes/mealie) - Self-hosted recipe manager and meal planner with a RestAPI backend and a reactive frontend.
