@@ -73,6 +73,7 @@
 - [is-vegan](https://github.com/hmontazeri/is-vegan) - A tool to help identify vegan and non-vegan food ingredients.
 - [KitchenOwl](https://github.com/TomBursch/kitchenowl) - Self-hosted grocery list and recipe manager with meal planning and expense tracking.
 - [Libre Calculator](https://github.com/tonyzedginidze/librecalculator) - Scales an ingredient quantity by the serving ratio, with input-specific worked steps and a scale-factor diagram.
+- [Liuzi Kitchen](https://github.com/yuzhang-zhong/liuzi-kitchen) - Agent skill and three zero-dependency Python helpers for cooking solo: plan meals from fridge contents, budget and cookware, scale shopping quantities, and fix dishes mid-cook.
 - [Mealie](https://github.com/mealie-recipes/mealie) - Self-hosted recipe manager and meal planner with a RestAPI backend and a reactive frontend.
 - [Mealient](https://github.com/kirmanak/Mealient) - An Android client for the Mealie self-hosted recipe manager.
 - [MEWPlanner](https://github.com/eleow/IRS-MR-2019-07-01-IS1FT-GRP-MEWPlanner) - A smart meal planner with a focus on diabetic-friendly meals (NUS-ISS project).
