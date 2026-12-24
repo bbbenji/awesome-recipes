@@ -64,6 +64,7 @@
 
 - [Chowdown](https://github.com/clarklab/chowdown) - Simple recipes in Markdown format.
 - [CookCLI](https://github.com/cooklang/cookcli) - Command-line tool and local web server for managing recipes written in Cooklang.
+- [Cups to Grams Converter](https://z-ax.com/portioncalc/cups-to-grams-converter/) - Free, no-signup converter from cups, tablespoons and teaspoons to grams and ounces, with per-ingredient densities for flour, sugar, butter, milk, oil, honey and rice.
 - [Domingo Fermenter Software](https://github.com/domingoclub/fermenter-software) - Software for controlling food fermentation processes (koji, tempeh).
 - [Food Recipe CNN](https://github.com/Murgio/Food-Recipe-CNN) - DeepChef: Classification of Cooking Dishes with Machine Learning.
 - [foodprocessor](https://github.com/pearofducks/foodprocessor) - A React/MobX JavaScript app for displaying recipes.
