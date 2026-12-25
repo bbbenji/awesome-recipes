@@ -67,6 +67,7 @@
 - [Domingo Fermenter Software](https://github.com/domingoclub/fermenter-software) - Software for controlling food fermentation processes (koji, tempeh).
 - [Food Recipe CNN](https://github.com/Murgio/Food-Recipe-CNN) - DeepChef: Classification of Cooking Dishes with Machine Learning.
 - [foodprocessor](https://github.com/pearofducks/foodprocessor) - A React/MobX JavaScript app for displaying recipes.
+- [Grocery List by Aisle](https://z-ax.com/grocerylist/) - Free in-browser grocery list maker that sorts typed items into store aisles, with check-off and copy, saved on the device and no sign-up.
 - [Grocy](https://github.com/grocy/grocy) - A self-hosted groceries and household management solution with recipe and meal planning features.
 - [HeaterMeter](https://github.com/CapnBry/HeaterMeter) - Raspberry Pi-based BBQ temperature controller.
 - [ingredient-parser](https://github.com/strangetom/ingredient-parser) - Python library for parsing structured data from recipe ingredient sentences.
