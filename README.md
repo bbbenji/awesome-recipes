@@ -62,6 +62,7 @@
 
 ## Tools
 
+- [BatchFinch Sourdough Calculator](https://batchfinch.com/kitchen/sourdough-calculator/) - Free calculator for dough weights, a recipe's true hydration and starter feeds.
 - [Chowdown](https://github.com/clarklab/chowdown) - Simple recipes in Markdown format.
 - [CookCLI](https://github.com/cooklang/cookcli) - Command-line tool and local web server for managing recipes written in Cooklang.
 - [Domingo Fermenter Software](https://github.com/domingoclub/fermenter-software) - Software for controlling food fermentation processes (koji, tempeh).
